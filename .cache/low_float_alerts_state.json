@@ -15,7 +15,7 @@
   "low_float|JFU|1440": "LONG",
   "low_float|SXTC|1440": "FLAT",
   "low_float|NXTC|1440": "LONG",
-  "low_float|PFAI|1440": "LONG",
+  "low_float|PFAI|1440": "FLAT",
   "low_float|SMXT|1440": "FLAT",
   "low_float|JVA|1440": "LONG",
   "low_float|NCPL|1440": "LONG",
