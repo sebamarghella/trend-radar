@@ -70,7 +70,7 @@
   "low_float|JLHL|1440": "FLAT",
   "low_float|INTS|1440": "FLAT",
   "low_float|BYAH|1440": "FLAT",
-  "low_float|PMI|1440": "LONG",
+  "low_float|PMI|1440": "FLAT",
   "low_float|EDSA|1440": "FLAT",
   "low_float|YI|1440": "FLAT",
   "low_float|ACON|1440": "FLAT",
