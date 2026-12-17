@@ -95,22 +95,6 @@
       }
     }
   },
-  "WSM": {
-    "entry_date": "2026-10-16",
-    "entry_price": 250.16000366210938,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "ECL": {
     "entry_date": "2026-10-19",
     "entry_price": 285.94000244140625,
@@ -239,22 +223,6 @@
       }
     }
   },
-  "CNC": {
-    "entry_date": "2026-10-22",
-    "entry_price": 71.23999786376953,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "UTHR": {
     "entry_date": "2026-10-22",
     "entry_price": 584.7899780273438,
@@ -370,22 +338,6 @@
   "AMT": {
     "entry_date": "2026-10-27",
     "entry_price": 183.8300018310547,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "CI": {
-    "entry_date": "2026-10-27",
-    "entry_price": 298.2799987792969,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",
@@ -655,22 +607,6 @@
       }
     }
   },
-  "INTU": {
-    "entry_date": "2026-11-09",
-    "entry_price": 338.2300109863281,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "CSX": {
     "entry_date": "2026-11-09",
     "entry_price": 50.47999954223633,
@@ -815,41 +751,9 @@
       }
     }
   },
-  "BRKRP": {
-    "entry_date": "2026-11-12",
-    "entry_price": 442.19000244140625,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "SOMN": {
     "entry_date": "2026-11-12",
     "entry_price": 47.91999816894531,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "PPLC": {
-    "entry_date": "2026-11-12",
-    "entry_price": 45.900001525878906,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",
