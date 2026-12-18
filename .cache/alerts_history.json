@@ -6563,5 +6563,50 @@
     "strategy_name": "Gaussian Channel Stocks Trend Radar",
     "interval_minutes": 1440,
     "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-18T00:56:37+00:00",
+    "asset_class": "stocks",
+    "symbol": "EBAY",
+    "pair": "EBAY",
+    "direction": "EXIT",
+    "price": 99.62999725341797,
+    "fill_date": "2026-12-17",
+    "entry_price": 120.47000122070312,
+    "exit_price": 99.62999725341797,
+    "late": false,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-18T00:56:37+00:00",
+    "asset_class": "stocks",
+    "symbol": "TJX",
+    "pair": "TJX",
+    "direction": "EXIT",
+    "price": 138.8000030517578,
+    "fill_date": "2026-12-17",
+    "entry_price": 138.1300048828125,
+    "exit_price": 138.8000030517578,
+    "late": false,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-18T00:56:37+00:00",
+    "asset_class": "stocks",
+    "symbol": "XYZ",
+    "pair": "XYZ",
+    "direction": "EXIT",
+    "price": 73.54000091552734,
+    "fill_date": "2026-12-17",
+    "entry_price": 79.30999755859375,
+    "exit_price": 73.54000091552734,
+    "late": false,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
   }
 ]

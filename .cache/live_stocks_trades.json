@@ -980,8 +980,8 @@
   "symbol": "CVX",
   "entry_date": "2026-09-25",
   "entry_price": 204.4499969482422,
-  "exit_date": null,
-  "exit_price": null,
+  "exit_date": "2026-12-17",
+  "exit_price": 195.41000366210938,
   "carried": true,
   "strategy": "Gaussian Channel Stocks Trend Radar",
   "split_mult": 1.0

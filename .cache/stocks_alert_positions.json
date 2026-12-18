@@ -111,22 +111,6 @@
       }
     }
   },
-  "EBAY": {
-    "entry_date": "2026-10-19",
-    "entry_price": 120.47000122070312,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "TXN": {
     "entry_date": "2026-10-20",
     "entry_price": 277.7799987792969,
@@ -546,22 +530,6 @@
   "ZTS": {
     "entry_date": "2026-11-02",
     "entry_price": 83.18000030517578,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "TJX": {
-    "entry_date": "2026-11-09",
-    "entry_price": 138.1300048828125,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",
@@ -1154,22 +1122,6 @@
   "D": {
     "entry_date": "2026-11-17",
     "entry_price": 67.27999877929688,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "XYZ": {
-    "entry_date": "2026-11-17",
-    "entry_price": 79.30999755859375,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",
