@@ -203,7 +203,7 @@
   "__strategy__|metals": "GaussianChannel v3.1 (default)",
   "__strategy__|commodities": "GaussianChannel v3.1 (default)",
   "stocks|AMD|1440": "FLAT",
-  "stocks|TEL|1440": "LONG",
+  "stocks|TEL|1440": "FLAT",
   "stocks|QCOM|1440": "FLAT",
   "stocks|ITUB|1440": "FLAT",
   "stocks|KEYS|1440": "FLAT",
