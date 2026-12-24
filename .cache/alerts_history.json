@@ -6623,5 +6623,35 @@
     "strategy_name": "Gaussian Channel Stocks Trend Radar",
     "interval_minutes": 1440,
     "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-24T01:42:40+00:00",
+    "asset_class": "stocks",
+    "symbol": "PRU",
+    "pair": "PRU",
+    "direction": "EXIT",
+    "price": 109.26000213623047,
+    "fill_date": "2026-12-22",
+    "entry_price": 120.30000305175781,
+    "exit_price": 109.26000213623047,
+    "late": true,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-24T01:42:40+00:00",
+    "asset_class": "stocks",
+    "symbol": "TXN",
+    "pair": "TXN",
+    "direction": "EXIT",
+    "price": 291.8599853515625,
+    "fill_date": "2026-12-22",
+    "entry_price": 277.7799987792969,
+    "exit_price": 291.8599853515625,
+    "late": true,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
   }
 ]
