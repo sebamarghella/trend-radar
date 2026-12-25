@@ -630,6 +630,16 @@
    "strategy": "Gaussian Channel Stocks Trend Radar",
    "position_fraction": 0.95,
    "fill_mode": "next_open"
+  },
+  {
+   "date": "2026-12-24",
+   "ret": 6.107885037701142e-05,
+   "equity": 0.9598571211892637,
+   "hodl_ret": 0.007077438511829737,
+   "n_open": 110,
+   "strategy": "Gaussian Channel Stocks Trend Radar",
+   "position_fraction": 0.95,
+   "fill_mode": "next_open"
   }
  ]
 }
