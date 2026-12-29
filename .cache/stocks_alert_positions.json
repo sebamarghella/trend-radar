@@ -415,22 +415,6 @@
       }
     }
   },
-  "ADSK": {
-    "entry_date": "2026-11-02",
-    "entry_price": 257.9100036621094,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "AZO": {
     "entry_date": "2026-11-02",
     "entry_price": 3253.010009765625,
@@ -594,22 +578,6 @@
   "CNP": {
     "entry_date": "2026-11-09",
     "entry_price": 40.810001373291016,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "PPL": {
-    "entry_date": "2026-11-09",
-    "entry_price": 35.70000076293945,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",

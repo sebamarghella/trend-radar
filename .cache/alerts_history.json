@@ -6668,5 +6668,35 @@
     "strategy_name": "Gaussian Channel Stocks Trend Radar",
     "interval_minutes": 1440,
     "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-29T03:56:16+00:00",
+    "asset_class": "stocks",
+    "symbol": "ADSK",
+    "pair": "ADSK",
+    "direction": "EXIT",
+    "price": 216.88999938964844,
+    "fill_date": "2026-12-28",
+    "entry_price": 257.9100036621094,
+    "exit_price": 216.88999938964844,
+    "late": false,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
+  },
+  {
+    "ts": "2026-12-29T03:56:16+00:00",
+    "asset_class": "stocks",
+    "symbol": "PPL",
+    "pair": "PPL",
+    "direction": "EXIT",
+    "price": 33.5,
+    "fill_date": "2026-12-28",
+    "entry_price": 35.70000076293945,
+    "exit_price": 33.5,
+    "late": false,
+    "strategy_name": "Gaussian Channel Stocks Trend Radar",
+    "interval_minutes": 1440,
+    "exchange": "Yahoo"
   }
 ]
