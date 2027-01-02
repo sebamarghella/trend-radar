@@ -7200,5 +7200,17 @@
   "strategy": "Gaussian Channel Stocks Trend Radar",
   "fill_mode": "next_open",
   "split_mult": 1.0
+ },
+ {
+  "key": "AVGO|2026-12-30",
+  "symbol": "AVGO",
+  "entry_date": "2026-12-31",
+  "entry_price": 390.6499938964844,
+  "exit_date": null,
+  "exit_price": null,
+  "carried": false,
+  "strategy": "Gaussian Channel Stocks Trend Radar",
+  "fill_mode": "next_open",
+  "split_mult": 1.0
  }
 ]

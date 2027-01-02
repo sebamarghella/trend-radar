@@ -431,38 +431,6 @@
       }
     }
   },
-  "PYPL": {
-    "entry_date": "2026-11-02",
-    "entry_price": 58.779998779296875,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "FMX": {
-    "entry_date": "2026-11-02",
-    "entry_price": 127.19999694824219,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
   "CCL": {
     "entry_date": "2026-11-02",
     "entry_price": 30.049999237060547,
@@ -898,22 +866,6 @@
   "ROIV": {
     "entry_date": "2026-11-16",
     "entry_price": 38.61000061035156,
-    "strategy": {
-      "name": "Gaussian Channel Stocks Trend Radar",
-      "logic_key": "gaussian_channel_stocks_v1",
-      "params": {
-        "poles": 4,
-        "period": 144,
-        "multiplier": 1.414,
-        "reduced_lag": false,
-        "fast_response": false,
-        "start_year": 2018
-      }
-    }
-  },
-  "FE": {
-    "entry_date": "2026-11-16",
-    "entry_price": 47.54999923706055,
     "strategy": {
       "name": "Gaussian Channel Stocks Trend Radar",
       "logic_key": "gaussian_channel_stocks_v1",
